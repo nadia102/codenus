@@ -72,8 +72,8 @@ The starter's `main.py` currently creates `Database` from the single `adapter` e
 
 ```bash
 renus extension 'codenus/kit==1.*'
-renus extension 'codenus/activity==2.*'
-renus extension 'codenus/tracker==2.*'
+renus extension 'codenus/activity==*'
+renus extension 'codenus/tracker==*'
 ```
 
 This step requires network access. Consult the [Renus documentation](https://github.com/kak-smko/renus) for extension management options.

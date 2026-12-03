@@ -42,7 +42,7 @@ async def run() -> None:
     while not stop_event.is_set():
         schedule.every(2).hours().do(
             "delete_expired",
-            cache.adelete_expired,
+            cache.delete_expired,
         )
 
         await schedule.run(parallel=True)

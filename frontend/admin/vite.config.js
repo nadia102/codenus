@@ -47,6 +47,9 @@ export default defineConfig({
     renusifyAutoImport(),
     vue({
       template: {
+        transformAssetUrls: {
+          includeAbsolute: false,
+        },
         compilerOptions: {
           comments: false
         },
