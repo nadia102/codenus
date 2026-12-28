@@ -114,11 +114,14 @@ export default defineConfig({
       '@': fileURLToPath(new URL('./src', import.meta.url))
     }
   },
-  css: {
+    css: {
     preprocessorOptions: {
       scss: {
-        api: 'modern-compiler'
+        api: "modern-compiler",
+        silenceDeprecations: ['legacy-js-api', 'import', 'if-function'],
+        quietDeps: true
       }
     }
   }
+
 })
